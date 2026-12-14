@@ -7,6 +7,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ---
 
+## [1.1.4](https://github.com/marvinrichter/spring-hexagonal-archetype/compare/v1.1.3...v1.1.4) (2026-12-14)
+
+
+### Documentation
+
+* reduce agent rules to what the repository does not show ([#32](https://github.com/marvinrichter/spring-hexagonal-archetype/issues/32)) ([dd09b41](https://github.com/marvinrichter/spring-hexagonal-archetype/commit/dd09b41b442aaca9973e706e222c2bd2d09c2932))
+
 ## [1.1.3](https://github.com/marvinrichter/spring-hexagonal-archetype/compare/v1.1.2...v1.1.3) (2026-08-23)
 
 
